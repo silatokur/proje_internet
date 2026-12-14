@@ -41,7 +41,7 @@ Kampüs OBS, PHP ve MySQL kullanarak geliştirdiğim bir öğrenci yönetim sist
 ## Proje Klasör Yapısı
 
 ```text
-Kampus-OBS/
+proje_internet/
 ├── screenshots/
 │   ├── anasayfa.png
 │   ├── giris.png
@@ -58,32 +58,34 @@ Kampus-OBS/
 ├── README.md
 ├── sil.php
 └── style.css
+```
 
 ## Kurulum
 
 Projeyi çalıştırmak için XAMPP kullanabilirsiniz.
 
-1. Proje klasörünü XAMPP içerisindeki htdocs klasörüne atın:
-   C:/xampp/htdocs/Kampus-OBS
+1. Proje klasörünü XAMPP içerisindeki `htdocs` klasörüne atın:
+   `C:/xampp/htdocs/proje_internet`
 
 2. XAMPP üzerinden Apache ve MySQL'i başlatın.
 
-3. phpMyAdmin'i açarak okul adında bir veritabanı oluşturun.
+3. phpMyAdmin'i açarak `okul` adında bir veritabanı oluşturun.
 
-4. okul veritabanı içerisinde students ve kullanicilar tablolarını oluşturun.
+4. `okul` veritabanını seçip **İçe Aktar (Import)** sekmesinden proje klasöründeki `okul.sql` dosyasını yükleyin. `students` ve `kullanicilar` tabloları otomatik olarak oluşturulur.
 
-5. db.php dosyasındaki veritabanı bağlantı bilgilerini kontrol edin.
+5. `db.php` dosyasındaki veritabanı bağlantı bilgilerini kontrol edin.
 
 6. Tarayıcıdan aşağıdaki adrese gidin:
-   http://localhost/Kampus-OBS
+   `http://localhost/proje_internet`
 
 ## Veritabanı
 
-Projede okul isimli MySQL veritabanı kullanılmaktadır.
+Projede `okul` isimli MySQL veritabanı kullanılmaktadır.
 
-* students: Öğrenci adı, soyadı, numarası ve bölüm bilgilerini tutar.
-* kullanicilar: Yönetici girişinde kullanılan kullanıcı adı ve şifre bilgilerini tutar.
+* **students:** Öğrenci adı, soyadı, numarası ve bölüm bilgilerini tutar.
+* **kullanicilar:** Yönetici girişinde kullanılan kullanıcı adı ve şifre bilgilerini tutar.
 
 ## Geliştirici
 
-Meryem Sıla Tokur
+**Meryem Sıla Tokur**
+[GitHub](https://github.com/silatokur) • [LinkedIn](https://www.linkedin.com/in/meryem-s%C4%B1la-tokur-911570449/)
